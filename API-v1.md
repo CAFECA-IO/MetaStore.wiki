@@ -154,13 +154,11 @@ GET /api/v1/user?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 ```
 
 ## Mint ERC20
-
-
-09. Transfer ERC20
-10. Export NFT
-11. NFT Detail
-12. Transfer NFT
-13. Check Owner
-14. Import NFT
-15. User History
-16. NFT History
+## Transfer ERC20
+## Export NFT
+## NFT Detail
+## Transfer NFT
+## Check Owner
+## Import NFT
+## User History
+## NFT History
