@@ -70,13 +70,13 @@ GET /api/v1/job/:jID?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 
 ## Create Game
 POST /api/v1/game?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
-```
+```json
 {
   "name": "My Awesome Game",
   "description": "It a cool, fantastic, and charming world"
 }
 ```
-```
+```json
 {
   "powerby": "MetaStore API v1.0.0",
   "success": true,
@@ -93,12 +93,12 @@ POST /api/v1/game?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 
 ## Create User
 POST /api/v1/user?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
-```
+```json
 {
   "userID": "feTteE58nPqVqyGUPE3LS4m2"
 }
 ```
-```
+```json
 {
   "powerby": "MetaStore API v1.0.0",
   "success": true,
@@ -113,7 +113,7 @@ POST /api/v1/user?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 
 ## User List
 GET /api/v1/user?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
-```
+```json
 {
   "powerby": "MetaStore API v1.0.0",
   "success": true,
@@ -130,7 +130,7 @@ GET /api/v1/user?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 
 ## User Detail
 GET /api/v1/user?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
-```
+```json
 {
   "powerby": "MetaStore API v1.0.0",
   "success": true,
