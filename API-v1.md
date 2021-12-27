@@ -1,39 +1,166 @@
 # API v1
 01. Register Content Provider
-02. Job Status
-03. Create Game
-04. Create User
-05. Mint ERC20
-06. Transfer ERC20
-07. Export NFT
-08. NFT Detail
-09. Check Owner
-10. Import NFT
-11. User History
-12. NFT History
+02. Reset API Key
+03. Job Status
+04. Create Game
+05. Create User
+06. User List
+07. User Detail
+08. Mint ERC20
+09. Transfer ERC20
+10. Export NFT
+11. NFT Detail
+12. Transfer NFT
+13. Check Owner
+14. Import NFT
+15. User History
+16. NFT History
 
 ## Register Content Provider
-```curl
-```
+POST /api/v1/contentProvider
 ```json
+{
+  "powerby": "MetaStore API v1.0.0",
+  "success": true,
+  "code": "00000000",
+  "message": "Register Content Provider",
+  "payload": {
+    "cpID": "CP00000001",
+    "apiKey": "aTCVVquS6fgsChy4rDzUgFQG",
+    "apiSecret": "eE6cDFL9k3ANm79Lz35sSNy3"
+  }
+}
+```
+
+## Reset API Key
+POST /api/v1/contentProvider/:cpID/reset
+- apiKey
+- apiSecret
+```json
+{
+  "powerby": "MetaStore API v1.0.0",
+  "success": true,
+  "code": "00000000",
+  "message": "Replace API Key",
+  "payload": {
+    "cpID": "CP00000001",
+    "apiKey": "dEKRm2Lnq2JV6UuGuUcuT73T",
+    "apiSecret": "AHM5CXSE2muQ8NnjnUbZHtJZ"
+  }
+}
 ```
 
 ## Job Status
+GET /api/v1/job/:jID?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
+```json
+{
+  "powerby": "MetaStore API v1.0.0",
+  "success": true,
+  "code": "00000000",
+  "message": "Job Status",
+  "payload": {
+    "jID": "1f7018f81b09ef027ff2abad58ba129fd41a61ea91d1c418478322c26d6eae3a",
+    "status": "processing / done / something wrong",
+    "success": true / false / null,
+    "finish": false,
+    "data": {}
+  }
+}
+```
 
 ## Create Game
+POST /api/v1/game?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
+```
+{
+  "name": "My Awesome Game",
+  "description": "It a cool, fantastic, and charming world"
+}
+```
+```
+{
+  "powerby": "MetaStore API v1.0.0",
+  "success": true,
+  "code": "00000000",
+  "message": "Job Status",
+  "payload": {
+    "jID": "1f7018f81b09ef027ff2abad58ba129fd41a61ea91d1c418478322c26d6eae3a",
+    "status": "processing",
+    "success": true,
+    "finish": false
+  }
+}
+```
 
 ## Create User
+POST /api/v1/user?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
+```
+{
+  "userID": "feTteE58nPqVqyGUPE3LS4m2"
+}
+```
+```
+{
+  "powerby": "MetaStore API v1.0.0",
+  "success": true,
+  "code": "00000000",
+  "message": "Job Status",
+  "payload": {
+    "userID": "feTteE58nPqVqyGUPE3LS4m2",
+    "address": "0x048Adee1B0E93b30f9F7b71f18b963cA9bA5dE3b"
+  }
+}
+```
+
+## User List
+GET /api/v1/user?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
+```
+{
+  "powerby": "MetaStore API v1.0.0",
+  "success": true,
+  "code": "00000000",
+  "message": "List User",
+  "payload": [
+    {
+      "userID": "feTteE58nPqVqyGUPE3LS4m2",
+      "address": "0x048Adee1B0E93b30f9F7b71f18b963cA9bA5dE3b"
+    }
+  ]
+}
+```
+
+## User Detail
+GET /api/v1/user?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
+```
+{
+  "powerby": "MetaStore API v1.0.0",
+  "success": true,
+  "code": "00000000",
+  "message": "User Detail",
+  "payload": {
+    "userID": "feTteE58nPqVqyGUPE3LS4m2",
+    "address": "0x048Adee1B0E93b30f9F7b71f18b963cA9bA5dE3b",
+    "createTime": 1640192131,
+    "assets": {
+      "erc20": [
+        { "contract": "0xAA5d3dFD9FCAA45124bD3B3573C3b720331805b8", "balance": "341000000000000" }
+      ],
+      "erc721": [
+        "0xd5a149a2E906613CB2e5c0FFf675AF2636Cf77bF",
+        "0x3F6f37e92AC9ed2242144D0a12E6D8f9b0D2D25b"
+      ]
+    }
+  }
+}
+```
 
 ## Mint ERC20
 
-## Export NFT (Mint NFT)
 
-## NFT Detail
-
-## Check Owner
-
-## Import NFT
-
-## User History
-
-## NFT History
+09. Transfer ERC20
+10. Export NFT
+11. NFT Detail
+12. Transfer NFT
+13. Check Owner
+14. Import NFT
+15. User History
+16. NFT History
