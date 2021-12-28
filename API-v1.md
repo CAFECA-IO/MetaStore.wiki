@@ -188,7 +188,7 @@ POST /api/v1/game/:gameID/nft/export?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
   "assetID": "feTteE58nPqVqyGUPE3LS4m2",
   "name": "EmeralSword",
   "file": "https://google.com/EmeralSword.png"
-  "data": { maxlength: "200 bytes" }
+  "data": { "maxlength": "200 bytes" }
 }
 ```
 
@@ -207,7 +207,7 @@ GET /api/v1/game/:gameID/nft/:nftID/detail?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
     "assetID": "feTteE58nPqVqyGUPE3LS4m2",
     "name": "EmeralSword",
     "file": "https://google.com/EmeralSword.png"
-    "data": { maxlength: "200 bytes" }
+    "data": { "maxlength": "200 bytes" }
   }
 }
 ```
