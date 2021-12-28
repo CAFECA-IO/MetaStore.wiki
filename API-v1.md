@@ -154,37 +154,97 @@ GET /api/v1/user?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 ```
 
 ## Mint ERC20
+POST /api/v1/game/:gameID/erc20/mint?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
+```json
+{
+  "userID": "feTteE58nPqVqyGUPE3LS4m2",
+  "amount": 100000000000000
+}
 ```
+```json
+{
+  "powerby": "MetaStore API v1.0.0",
+  "success": true,
+  "code": "00000000",
+  "message": "Mint ERC20: feTteE58nPqVqyGUPE3LS4m2"
+}
 ```
 
 ## Transfer ERC20
-```
+POST /api/v1/game/:gameID/erc20/transfer?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
+```json
+{
+  "fromUserID": "feTteE58nPqVqyGUPE3LS4m2",
+  "toUserID": "feTteE58nPqVqyGUPE3LS4m2",
+  "amount": 100000000000000
+}
 ```
 
 ## Export NFT
-```
+POST /api/v1/game/:gameID/nft/export?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
+```json
+{
+  "userID": "feTteE58nPqVqyGUPE3LS4m2",
+  "assetID": "feTteE58nPqVqyGUPE3LS4m2",
+  "name": "EmeralSword",
+  "file": "https://google.com/EmeralSword.png"
+  "data": { maxlength: "200 bytes" }
+}
 ```
 
 ## NFT Detail
-```
+GET /api/v1/game/:gameID/nft/:nftID/detail?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
+```json
+{
+  "powerby": "MetaStore API v1.0.0",
+  "success": true,
+  "code": "00000000",
+  "message": "NFT Detail",
+  "payload": {
+    "contract": "0x2fcC8f10D5Ef02A5Fd04d4B4BffF45d11e0f8ca9",
+    "nftID": "0x1",
+    "owner": "feTteE58nPqVqyGUPE3LS4m2",
+    "assetID": "feTteE58nPqVqyGUPE3LS4m2",
+    "name": "EmeralSword",
+    "file": "https://google.com/EmeralSword.png"
+    "data": { maxlength: "200 bytes" }
+  }
+}
 ```
 
 ## Transfer NFT
-```
+POST /api/v1/game/:gameID/nft/:nftID/transfer?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
+```json
+{
+  "fromUserID": "feTteE58nPqVqyGUPE3LS4m2",
+  "toUserID": "feTteE58nPqVqyGUPE3LS4m2"
+}
 ```
 
 ## Check Owner
-```
+GET /api/v1/game/:gameID/nft/:nftID/owner/:userID?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
+```json
+{
+  "powerby": "MetaStore API v1.0.0",
+  "success": true,
+  "code": "00000000",
+  "message": "Check Owner: {nftID}"
+}
 ```
 
 ## Import NFT
-```
-
+POST /api/v1/game/:gameID/nft/:nftID/import?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
+```json
+{
+  "powerby": "MetaStore API v1.0.0",
+  "success": true,
+  "code": "00000000",
+  "message": "Import NFT: {nftID}"
+}
 ```
 
 ## User History
 ```
-{}
 ```
 
 ## NFT History
