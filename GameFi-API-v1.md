@@ -1,4 +1,4 @@
-# GameFi API v1
+# API List
 01. Register Content Provider
 02. Reset API Key
 03. Job Status
