@@ -190,6 +190,19 @@ POST /api/v1/game/:gameID/nft/export?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
   "data": { "maxlength": "200 bytes" }
 }
 ```
+```
+  "powerby": "MetaStore API v1.0.0",
+  "success": true,
+  "code": "00000000",
+  "message": "Job Status",
+  "payload": {
+    "jID": "1f7018f81b09ef027ff2abad58ba129fd41a61ea91d1c418478322c26d6eae3a",
+    "status": "processing",
+    "success": true,
+    "finish": false
+  }
+}
+```
 
 ## NFT Detail
 GET /api/v1/game/:gameID/nft/:nftID/detail?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
@@ -210,6 +223,19 @@ GET /api/v1/game/:gameID/nft/:nftID/detail?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
   }
 }
 ```
+```
+  "powerby": "MetaStore API v1.0.0",
+  "success": true,
+  "code": "00000000",
+  "message": "Job Status",
+  "payload": {
+    "jID": "1f7018f81b09ef027ff2abad58ba129fd41a61ea91d1c418478322c26d6eae3a",
+    "status": "processing",
+    "success": true,
+    "finish": false
+  }
+}
+```
 
 ## Transfer NFT
 POST /api/v1/game/:gameID/nft/:nftID/transfer?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
@@ -217,6 +243,19 @@ POST /api/v1/game/:gameID/nft/:nftID/transfer?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 {
   "fromUserID": "feTteE58nPqVqyGUPE3LS4m2",
   "toUserID": "feTteE58nPqVqyGUPE3LS4m2"
+}
+```
+```
+  "powerby": "MetaStore API v1.0.0",
+  "success": true,
+  "code": "00000000",
+  "message": "Job Status",
+  "payload": {
+    "jID": "1f7018f81b09ef027ff2abad58ba129fd41a61ea91d1c418478322c26d6eae3a",
+    "status": "processing",
+    "success": true,
+    "finish": false
+  }
 }
 ```
 
@@ -239,6 +278,19 @@ POST /api/v1/game/:gameID/nft/:nftID/import?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
   "success": true,
   "code": "00000000",
   "message": "Import NFT: {nftID}"
+}
+```
+```
+  "powerby": "MetaStore API v1.0.0",
+  "success": true,
+  "code": "00000000",
+  "message": "Job Status",
+  "payload": {
+    "jID": "1f7018f81b09ef027ff2abad58ba129fd41a61ea91d1c418478322c26d6eae3a",
+    "status": "processing",
+    "success": true,
+    "finish": false
+  }
 }
 ```
 
