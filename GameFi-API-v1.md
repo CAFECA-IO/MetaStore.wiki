@@ -142,7 +142,7 @@ GET /api/v1/user/:userID?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
     "createTime": 1640192131,
     "assets": {
       "erc20": [
-        { "contract": "0xAA5d3dFD9FCAA45124bD3B3573C3b720331805b8", "balance": "341000000000000" }
+        { "name": "my awesome token", "balance": "341000000000000" }
       ],
       "erc721": [
         "0xd5a149a2E906613CB2e5c0FFf675AF2636Cf77bF",
