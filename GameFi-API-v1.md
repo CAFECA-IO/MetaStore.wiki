@@ -253,3 +253,4 @@ POST /api/v1/game/:gameID/nft/:nftID/import?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 - 需 IP 白名單
 - 需可定義 ERC20 Name, Symbol
 - GAME 需可定義 Name, Symbol
+- 需補上 job status data
