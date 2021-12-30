@@ -248,3 +248,7 @@ POST /api/v1/game/:gameID/nft/:nftID/import?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 ```
 
 ## NFT History
+
+### COMMENTS
+- 需 IP 白名單
+- 需可定義 ERC20 名稱
