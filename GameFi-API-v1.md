@@ -206,7 +206,7 @@ POST /api/v1/game/:gameID/nft/export?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 JOB RESULT:
 ```JSON
 {
-  "nftID: "0xd5a149a2E906613CB2e5c0FFf675AF2636Cf77bF-1",
+  "nftID": "0xd5a149a2E906613CB2e5c0FFf675AF2636Cf77bF-1",
   "contract": "0xd5a149a2E906613CB2e5c0FFf675AF2636Cf77bF",
   "tokenID": "1"
 }
