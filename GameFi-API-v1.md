@@ -307,3 +307,4 @@ POST /api/v1/game/:gameID/nft/:nftID/import?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 - 需補上 job status data
 - Mint ERC20 需包裝額外收費
 - assetID -> itemID
+- file -> description
