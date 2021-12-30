@@ -316,3 +316,4 @@ POST /api/v1/game/:gameID/nft/:nftID/import?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 - Mint ERC20 需包裝額外收費
 - assetID -> itemID
 - file -> description
+- sample
