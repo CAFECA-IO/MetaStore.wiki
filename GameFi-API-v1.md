@@ -306,3 +306,4 @@ POST /api/v1/game/:gameID/nft/:nftID/import?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 - GAME 需可定義 Name, Symbol
 - 需補上 job status data
 - Mint ERC20 需包裝額外收費
+- assetID -> itemID
