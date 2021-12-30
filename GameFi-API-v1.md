@@ -129,7 +129,7 @@ GET /api/v1/user?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 ```
 
 ## User Detail
-GET /api/v1/user?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
+GET /api/v1/user/:userID?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 ```json
 {
   "powerby": "MetaStore API v1.0.0",
