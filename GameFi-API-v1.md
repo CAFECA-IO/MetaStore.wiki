@@ -317,3 +317,4 @@ POST /api/v1/game/:gameID/nft/:nftID/import?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 - assetID -> itemID
 - file -> description
 - sample
+- 接到外部交易所
