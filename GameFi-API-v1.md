@@ -8,11 +8,11 @@
 07. User Detail
 08. Mint ERC20
 09. Transfer ERC20
-10. Export NFT
+10. Mint NFT
 11. NFT Detail
 12. Transfer NFT
 13. Check Owner
-14. Import NFT
+14. Burn NFT
 15. User History
 16. NFT History
 
