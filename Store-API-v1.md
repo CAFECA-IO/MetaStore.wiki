@@ -1,4 +1,5 @@
 # API List
+SERVER: https://metastore.tidebit.network
 01. Register Shop
 02. Reset API Key
 03. Job Status
@@ -153,7 +154,7 @@ GET /api/v1/user/:userID?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 ```
 
 ## Mint ERC20
-POST /api/v1/game/:gameID/erc20/mint?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
+POST /api/v1/store/:storeID/erc20/mint?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 ```json
 {
   "userID": "feTteE58nPqVqyGUPE3LS4m2",
