@@ -180,7 +180,7 @@ POST /api/v1/game/:gameID/erc20/transfer?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 }
 ```
 
-## Export NFT
+## Mint NFT
 POST /api/v1/game/:gameID/nft/export?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 ```json
 {
@@ -279,7 +279,7 @@ GET /api/v1/game/:gameID/nft/:nftID/owner/:userID?apiKey=dEKRm2Lnq2JV6UuGuUcuT73
 }
 ```
 
-## Import NFT
+## Burn NFT
 POST /api/v1/game/:gameID/nft/:nftID/import?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 ```json
 {
