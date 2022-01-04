@@ -199,6 +199,8 @@ POST /api/v1/store/:storeID/nft/mint?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
   "message": "Job Status",
   "payload": {
     "jID": "1f7018f81b09ef027ff2abad58ba129fd41a61ea91d1c418478322c26d6eae3a",
+    "txHash": "0x0a69348e33b0f38275b48459f4aada15b8fa33dda0765e72b9d6a7f982e770eb",
+    "contract": "0x7802386e565561E7b0a13A029beb026D9546305a",
     "status": "processing",
     "success": true,
     "finish": false
