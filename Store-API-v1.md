@@ -281,7 +281,7 @@ GET /api/v1/game/:gameID/nft/:nftID/owner/:userID?apiKey=dEKRm2Lnq2JV6UuGuUcuT73
 ```
 
 ## Burn NFT
-POST /api/v1/store/:storeID/nft/:nftID/import?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
+POST /api/v1/store/:storeID/nft/:nftID/burn?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 ```json
 {
   "powerby": "MetaStore API v1.0.0",
