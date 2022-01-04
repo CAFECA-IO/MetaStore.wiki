@@ -181,10 +181,11 @@ POST /api/v1/game/:gameID/erc20/transfer?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 ```
 
 ## Mint NFT
-POST /api/v1/game/:gameID/nft/export?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
+POST /api/v1/store/:storeID/nft/mint?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 ```json
 {
   "userID": "feTteE58nPqVqyGUPE3LS4m2",
+  "address": "0x048Adee1B0E93b30f9F7b71f18b963cA9bA5dE3b",
   "assetID": "feTteE58nPqVqyGUPE3LS4m2",
   "name": "EmeralSword",
   "file": "https://google.com/EmeralSword.png"
@@ -280,13 +281,13 @@ GET /api/v1/game/:gameID/nft/:nftID/owner/:userID?apiKey=dEKRm2Lnq2JV6UuGuUcuT73
 ```
 
 ## Burn NFT
-POST /api/v1/game/:gameID/nft/:nftID/import?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
+POST /api/v1/store/:storeID/nft/:nftID/import?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 ```json
 {
   "powerby": "MetaStore API v1.0.0",
   "success": true,
   "code": "00000000",
-  "message": "Import NFT: {nftID}"
+  "message": "Burn NFT: {nftID}"
 }
 ```
 ```
