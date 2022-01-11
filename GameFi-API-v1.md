@@ -6,9 +6,7 @@
 05. Create User
 06. User List
 07. User Detail
-08. Mint ERC20
 09. Transfer ERC20
-10. Mint NFT
 11. NFT Detail
 12. Transfer NFT
 13. Check Owner
@@ -149,23 +147,6 @@ GET /api/v1/user/:userID?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
       ]
     }
   }
-}
-```
-
-## Mint ERC20
-POST /api/v1/game/:gameID/erc20/mint?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
-```json
-{
-  "userID": "feTteE58nPqVqyGUPE3LS4m2",
-  "amount": 100000000000000
-}
-```
-```json
-{
-  "powerby": "MetaStore API v1.0.0",
-  "success": true,
-  "code": "00000000",
-  "message": "Mint ERC20: feTteE58nPqVqyGUPE3LS4m2"
 }
 ```
 
@@ -313,7 +294,6 @@ POST /api/v1/game/:gameID/nft/:nftID/import?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 - 需可定義 ERC20 Name, Symbol
 - GAME 需可定義 Name, Symbol
 - 需補上 job status data
-- Mint ERC20 需包裝額外收費
 - assetID -> itemID
 - file -> description
 - sample
