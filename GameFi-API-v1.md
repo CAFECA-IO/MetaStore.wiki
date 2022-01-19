@@ -37,8 +37,12 @@ POST /api/v1/contentProvider
 
 ## Reset API Key
 POST /api/v1/contentProvider/:cpID/reset
-- apiKey
-- apiSecret
+```json
+{
+  "apiKey": "aTCVVquS6fgsChy4rDzUgFQG",
+  "apiSecret": "eE6cDFL9k3ANm79Lz35sSNy3"
+}
+```
 ```json
 {
   "powerby": "MetaStore API v1.0.0",
