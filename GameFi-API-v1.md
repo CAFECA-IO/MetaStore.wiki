@@ -6,13 +6,13 @@
 05. Create User
 06. User List
 07. User Detail
-09. Transfer ERC20
-11. NFT Detail
-12. Transfer NFT
-13. Check Owner
-14. Burn NFT
-15. User History
-16. NFT History
+08. Mint NFT
+09. NFT Detail
+10. Transfer NFT
+11. Check Owner
+12. Burn NFT
+13. User History
+14. NFT History
 
 ## Register Content Provider
 POST /api/v1/contentProvider
@@ -160,8 +160,8 @@ POST /api/v1/game/:gameID/erc20/transfer?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 }
 ```
 
-## Export NFT
-POST /api/v1/game/:gameID/nft/export?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
+## Mint NFT
+POST /api/v1/game/:gameID/nft/mint?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 ```json
 {
   "userID": "feTteE58nPqVqyGUPE3LS4m2",
@@ -259,8 +259,8 @@ GET /api/v1/game/:gameID/nft/:nftID/owner/:userID?apiKey=dEKRm2Lnq2JV6UuGuUcuT73
 }
 ```
 
-## Import NFT
-POST /api/v1/game/:gameID/nft/:nftID/import?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
+## Burn NFT
+POST /api/v1/game/:gameID/nft/:nftID/burn?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 ```json
 {
   "powerby": "MetaStore API v1.0.0",
@@ -288,3 +288,5 @@ POST /api/v1/game/:gameID/nft/:nftID/import?apiKey=dEKRm2Lnq2JV6UuGuUcuT73T
 ```
 
 ## NFT History
+```
+```
