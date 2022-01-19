@@ -16,6 +16,11 @@
 
 ## Register Content Provider
 POST /api/v1/contentProvider
+```JSON
+{
+  "cpID": "CP00000001"
+}
+```
 ```json
 {
   "powerby": "MetaStore API v1.0.0",
